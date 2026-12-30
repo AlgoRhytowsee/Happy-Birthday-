@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#34251d">
+<title>For Your Day — Birthday Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&family=Noto+Serif+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="music" src="assets/song.mp3" loop preload="auto"></audio>
+<div class="grain"></div>
+<div class="site">
+  <nav class="nav">
+    <a href="#" class="monogram" data-go="welcome">T<span>·</span>Y</a>
+    <div class="nav-center">A SMALL BIRTHDAY COLLECTION</div>
+    <button class="sound" id="soundBtn" aria-label="Toggle music"><span class="sound-dot"></span><span id="soundText">SOUND OFF</span></button>
+  </nav>
+
+  <main>
+    <section class="page show" id="welcome">
+      <div class="welcome-layout">
+        <div class="welcome-copy">
+          <p class="kicker"><i>✳</i> A DAY MADE TO CELEBRATE YOU</p>
+          <h1>Today is<br><em>all yours.</em></h1>
+          <p class="welcome-desc">A little place for the words, photographs<br>and moments I wanted you to keep.</p>
+          <button class="enter" id="enter"><span>OPEN YOUR DAY</span><b>↗</b></button>
+          <div class="welcome-note">PLEASE TAKE YOUR TIME <span>—</span> THERE IS NO RUSH</div>
+        </div>
+        <div class="welcome-art">
+          <div class="art-outline"></div>
+          <div class="art-inner">
+            <span class="art-top">A NOTE TO YOU</span>
+            <div class="art-star">✳</div>
+            <div class="art-happy">happy<br><i>birthday</i></div>
+            <span class="art-bottom">WITH EVERY GOOD WISH · 2026</span>
+          </div>
+          <span class="side-caption">A MOMENT IN TIME · Nº 01</span>
+        </div>
+      </div>
+      <div class="welcome-bottom"><span>MADE OF MEMORIES</span><span>SCROLL LESS, FEEL MORE</span></div>
+    </section>
+
+    <section class="page inner-page" id="letters">
+      <div class="page-head"><span class="number">01 — THE LETTERS</span><span class="ornament">✳</span></div>
+      <div class="heading-row"><h2>Words that<br><em>stay.</em></h2><p>কিছু অনুভূতি চিঠির পাতাতেই<br>সবচেয়ে সুন্দরভাবে থেকে যায়।</p></div>
+      <div class="letters">
+        <article class="letter">
+          <div class="letter-top"><span>একটি চিঠি</span><span>বাংলা · ০১</span></div>
+          <div class="letter-symbol">❧</div>
+          <h3>তোমার জন্য</h3>
+          <p>কিছু দিন ক্যালেন্ডারের অন্য সব দিনের মতো নয়। কিছু দিন আসে, যেগুলোকে ঘিরে আলাদা করে কিছু সুন্দর কথা জমিয়ে রাখতে ইচ্ছে করে। আজ তেমনই একটি দিন।</p>
+          <p>তোমার জীবনের নতুন বছরটি হোক শান্ত, সুন্দর আর সম্ভাবনায় ভরা। ছোট ছোট আনন্দগুলো তোমার দিনকে আলোকিত করুক, আর তোমার প্রতিটি স্বপ্ন ধীরে ধীরে নিজের ঠিকানা খুঁজে পাক।</p>
+          <p>সময় বদলাবে, অনেক নতুন গল্প তৈরি হবে—তবু আজকের এই দিনটি তোমার কাছে সুন্দর একটি স্মৃতি হয়ে থাকুক। শুভ জন্মদিন , মৃণালিনী 🪷। তোমাকে ভালোবাসি, ভালোবাসবো </p>
+          <div class="letter-sign"> শুধু তোমারই <span>✦</span></div>
+        </article>
+        <article class="letter english">
+          <div class="letter-top"><span>A LETTER FOR YOU</span><span>ENGLISH · 02</span></div>
+          <div class="letter-symbol">❧</div>
+          <h3>On your birthday</h3>
+          <p>There are days that deserve to be held a little closer, and today is one of them. I hope you find a hundred small reasons to smile, and a thousand more reasons to look forward to what comes next.</p>
+          <p>May this new chapter bring you the kind of happiness that feels quiet and real, the courage to follow what matters, and memories that become lovely stories with time.</p>
+          <p>Whatever this year brings, I hope it brings you closer to the things that make your heart feel at home. Happy birthday . May the days ahead be good to you. I LOVE YOU ,AMBRINA🎀</p>
+          <div class="letter-sign">With warm wishes <span>✦</span></div>
+        </article>
+      </div>
+      <div class="page-actions"><button class="back" data-go="welcome">← BACK</button><button class="next" data-go="film">A LITTLE FILM <span>↗</span></button></div>
+    </section>
+
+    <section class="page inner-page" id="film">
+      <div class="page-head"><span class="number">02 — MOVING MEMORIES</span><span class="ornament">✳</span></div>
+      <div class="heading-row"><h2>Somewhere<br><em>in motion.</em></h2><p>স্থির ছবির বাইরেও কিছু মুহূর্ত<br>চলতে থাকে মনের ভেতর।</p></div>
+      <div class="film-wrap">
+        <div class="film-label"><span>MEMORY NO. 01</span><span>PLAY WHENEVER YOU LIKE</span></div>
+        <video controls playsinline poster="assets/video-poster.jpg">
+          <source src="assets/memory-video.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video>
+        <div class="film-caption">A little collection of moments worth keeping.</div>
+      </div>
+      <div class="page-actions"><button class="back" data-go="letters">← LETTERS</button><button class="next" data-go="gallery">THE GALLERY <span>↗</span></button></div>
+    </section>
+
+    <section class="page inner-page" id="gallery">
+      <div class="page-head"><span class="number">03 — THE PHOTO ALBUM</span><span class="ornament">✳</span></div>
+      <div class="heading-row"><h2>Little things,<br><em>kept forever.</em></h2><p>কিছু ছবি, কিছু সময়,<br>আর অনেকটা অনুভব।</p></div>
+      <div class="album">
+        <figure class="shot shot-large"><img src="assets/photo-1.jpeg" alt="Memory photograph"><figcaption>01 / She</figcaption></figure>
+        <figure class="shot shot-small"><img src="assets/photo-2.jpeg" alt="Memory photograph"><figcaption>02 / 🍯🪷</figcaption></figure>
+        <figure class="shot shot-small"><img src="assets/photo-3.jpeg" alt="Memory photograph"><figcaption>03 / MY Flower With Flowers</figcaption></figure>
+        <figure class="shot shot-large"><img src="assets/photo-4.jpeg" alt="Memory photograph"><figcaption>04 / The Bride</figcaption></figure>
+        <figure class="shot shot-small"><img src="assets/photo-5.jpeg" alt="Memory photograph"><figcaption>05 / keep this one</figcaption></figure>
+        <figure class="shot shot-small"><img src="assets/photo-6.jpeg" alt="Memory photograph"><figcaption>06 / little joys</figcaption></figure>
+      </div>
+      <div class="page-actions"><button class="back" data-go="film">← THE FILM</button><button class="next" data-go="last">ONE LAST THING <span>↗</span></button></div>
+    </section>
+
+    <section class="page last-page" id="last">
+      <div class="last-frame">
+        <span class="last-kicker">BEFORE THIS LITTLE PLACE CLOSES</span>
+        <div class="last-star">✳</div>
+        <h2>More life.<br>More light.<br><em>More you.</em></h2>
+        <p>May the coming days bring beautiful surprises,<br>kind people and moments you never want to forget.</p>
+        <div class="last-line">HAPPY BIRTHDAY <span>·</span> ALWAYS KEEP SHINING</div>
+        <button class="enter return" data-go="welcome"><span>RETURN TO THE BEGINNING</span><b>↗</b></button>
+      </div>
+    </section>
+  </main>
+  <footer><span>© Yusha's...☁️⛰️</span><span>DESIGNED WITH CARE <b>✳</b></span></footer>
+</div>
+<div class="image-viewer" id="imageViewer" role="dialog" aria-modal="true" aria-label="Photograph preview">
+  <button class="image-viewer-close" id="imageViewerClose" aria-label="Close image">×</button>
+  <img id="imageViewerImage" src="" alt="Expanded memory photograph">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
